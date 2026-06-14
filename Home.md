@@ -21,7 +21,3 @@ VIA is designed around a vision-primary, conservative guidance pipeline: camera 
 - [Internal API](Internal-API): stable internal Kotlin module surfaces used by the app pipeline.
 - [Examples](Examples): conceptual Kotlin-style usage snippets for the detector/analyzer/guidance flow.
 - [Limitations / Troubleshooting](Limitations-Troubleshooting): known limits, safety caveats, and common setup issues.
-
-## Traceability
-
-This Wiki update is part of issue [#74](https://github.com/25-p-project-team-6/VIA-Safe-Crosswalk/issues/74) for open-source submission documentation polish. Source-code documentation changes should be reviewed through a PR targeting `develop`.
