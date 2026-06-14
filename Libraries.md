@@ -18,6 +18,10 @@ The project is an Android app built around on-device camera analysis and guidanc
 - LiteRT / TensorFlow Lite runtime components are used for local model inference.
 - GPU acceleration dependencies are present where supported by the device/runtime.
 
+![YOLO model metrics summary](images/yolo-metrics-summary.png)
+
+The chart is a project report snapshot for the local detector selection work. Treat it as documentation context, not as a guarantee for every device, camera, or crosswalk environment.
+
 ## Platform services
 
 - Android sensor APIs provide gyroscope/gravity orientation context.

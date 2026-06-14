@@ -4,6 +4,16 @@ VIA Safe Crosswalk is an Android assistive crosswalk guidance project. It uses C
 
 > Safety note: this app is an assistive aid only. It does not replace official pedestrian signals, traffic laws, environmental awareness, or user judgment.
 
+<p align="center">
+  <img src="images/via-logo.png" alt="VIA Safe Crosswalk logo" width="180">
+</p>
+
+## Visual overview
+
+![VIA design overview](images/overview-flow.png)
+
+VIA is designed around a vision-primary, conservative guidance pipeline: camera detections drive the signal decision, while motion/location context can only support short continuity after walking has already been visually established.
+
 ## Documentation map
 
 - [Installation](Installation): Android Studio, SDK, and Gradle build guidance.

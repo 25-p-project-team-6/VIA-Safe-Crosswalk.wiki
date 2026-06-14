@@ -24,6 +24,10 @@ when (guidance.advisory) {
 }
 ```
 
+![Fail-safe conservative guidance example](images/failsafe-flow.png)
+
+The policy is fail-safe by design: uncertain or blocked situations should become `WAIT` or `STOP`, not an autonomous crossing command.
+
 ## Support-only crossing context
 
 ```kotlin
