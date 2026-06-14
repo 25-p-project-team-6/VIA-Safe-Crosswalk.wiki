@@ -10,7 +10,7 @@ VIA Safe Crosswalk is an Android assistive crosswalk guidance project. It uses C
 
 ## Visual overview
 
-![VIA Safe Crosswalk AI-generated overview](images/overview-flow.png)
+![VIA Safe Crosswalk AI-generated overview](images/overview-flow.png?v=c9a972c)
 
 VIA is designed around a vision-primary, conservative guidance pipeline: camera detections drive the signal decision, while motion/location context can only support short continuity after walking has already been visually established.
 
